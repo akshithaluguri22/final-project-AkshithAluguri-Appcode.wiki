@@ -3,6 +3,8 @@
 # Overview
 The system can be used to monitor indoor air quality and provide real-time information on temperature, humidity, and air pollution levels. The Raspberry Pi can be used as a microcontroller to collect data from the sensors and send it to a server or cloud-based platform. The humidity and temperature sensors can be used to monitor the indoor environment and ensure that it is within a safe and comfortable range. With this system, it is possible to improve indoor air quality and ensure a safe and healthy environment for occupants.
 
+![image](https://user-images.githubusercontent.com/51955220/230824041-036466e0-542f-465e-98b7-613afe543997.png)
+
 The project has a Raspberry Pi board that functions as a server, while the other Raspberry Pi board is a distinct client. The client is interfaced with a temperature sensor and a humidity sensor. WIFI is used to send data from client-side sensors to the server. 
 
 # Target Build System
