@@ -7,6 +7,12 @@ The system can be used to monitor indoor air quality and provide real-time infor
 
 The project has a Raspberry Pi board that functions as a server, while the other Raspberry Pi board is a distinct client. The client is interfaced with a temperature sensor and a humidity sensor. WIFI is used to send data from client-side sensors to the server. 
 
+#Project Goals:
+1. Build a coustum Iamge using Buildroot for server.
+2. Build a custon Image using Buildroot for Client.
+3. Interface Temperature sensor using I2c.
+4. Implement MQTT connection between Client and server.
+
 # Target Build System
 Buildroot is used as a bring-up tool to handle the kernel in this project.
 
@@ -15,22 +21,21 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 2. Sensors - Humidity Sensor, Temperature Sensor.
 
 # Open Source Projects Used
-1. Buildroot
-2. mosquitto
-3. NGINX Server
+1. [Buildroot](https://buildroot.org/)
+2. [MQTT](https://mqtt.org/)
+3. [I2C] (https://www.kernel.org/doc/Documentation/i2c/dev-interface)
 
 
 # Previously Discussed Content
-1. Buildroot
+1. Configuring Buildroot
 2. SysLogging
-3. i2c-tools
 
 # New Content
 1. Using build root, configure a wifi interface on a Raspberry Pi.
 2. Sensor interfacing over the client Raspberry Pi.
 
 # Shared Material
-1. https://www.raspberrypi.com/
+1. 
 2. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
 3. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints 
 
