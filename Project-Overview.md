@@ -23,7 +23,7 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 # Open Source Projects Used
 1. [Buildroot](https://buildroot.org/)
 2. [MQTT](https://mqtt.org/)
-3. [I2C] (https://www.kernel.org/doc/Documentation/i2c/dev-interface)
+3. [I2C](https://www.kernel.org/doc/Documentation/i2c/dev-interface)
 
 
 # Previously Discussed Content
@@ -35,9 +35,8 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 2. Sensor interfacing over the client Raspberry Pi.
 
 # Shared Material
-1. 
-2. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
-3. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints 
+1. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
+2. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints 
 
 # Source Code Organization
 
