@@ -3,7 +3,7 @@
 # Overview
 The system can be used to monitor indoor air quality and provide real-time information on temperature, humidity, and air pollution levels. The Raspberry Pi can be used as a microcontroller to collect data from the sensors and send it to a server or cloud-based platform. The humidity and temperature sensors can be used to monitor the indoor environment and ensure that it is within a safe and comfortable range. With this system, it is possible to improve indoor air quality and ensure a safe and healthy environment for occupants.
 
-The project has a Raspberry Pi board that functions as a server, while the other Raspberry Pi board is a distinct client. The client is linked to a temperature sensor and a humidity sensor. WIFI is used to send data from client-side sensors to the server. 
+The project has a Raspberry Pi board that functions as a server, while the other Raspberry Pi board is a distinct client. The client is interfaced with a temperature sensor and a humidity sensor. WIFI is used to send data from client-side sensors to the server. 
 
 # Target Build System
 Buildroot is used as a bring-up tool to handle the kernel in this project.
@@ -21,6 +21,7 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 # Previously Discussed Content
 1. Buildroot
 2. SysLogging
+3. i2c-tools
 
 # New Content
 1. Using build root, configure a wifi interface on a Raspberry Pi.
@@ -33,9 +34,9 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Server Buildroot Repository will be hosted at [HERE](https://github.com/cu-ecen-aeld/final-project-Ruthvik-Chanda)
 
-ApplicationX code will be hosted in a repository at [TBD]
+Client Buildroot Repository will be hosted at [HERE](https://github.com/cu-ecen-aeld/final-project-akshithaluguri22)
 
 # Group Overview
 ## Team project members:
