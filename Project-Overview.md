@@ -1,42 +1,47 @@
+# Air Quality Monitoring System
+
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+The system can be used to monitor indoor air quality and provide real-time information on temperature, humidity, and air pollution levels. The Raspberry Pi can be used as a microcontroller to collect data from the sensors and send it to a server or cloud-based platform. The humidity and temperature sensors can be used to monitor the indoor environment and ensure that it is within a safe and comfortable range. With this system, it is possible to improve indoor air quality and ensure a safe and healthy environment for occupants.
+
+The project has a Raspberry Pi board that functions as a server, while the other Raspberry Pi board is a distinct client. The client is linked to a temperature sensor and a humidity sensor. WIFI is used to send data from client-side sensors to the server. 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Buildroot is used as a bring-up tool to handle the kernel in this project.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+1. Two Raspberry Pi 3B+ [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+2. Sensors - Humidity Sensor, Temperature Sensor.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+1. Buildroot
+2. mosquitto
+3. NGINX Server
+
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+1. Buildroot
+2. SysLogging
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+1. Using build root, configure a wifi interface on a Raspberry Pi.
+2. Sensor interfacing over the client Raspberry Pi.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+1. https://www.raspberrypi.com/
+2. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
+3. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints 
 
 # Source Code Organization
-TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+ApplicationX code will be hosted in a repository at [TBD]
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects.
-
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+Ruthvik R Chanda : Responsible for getting the sensor data from the Humidity Sensor and Transmission of data to the server using MQTT.
+Akshith Aluguri  : Responsible for getting the sensor data from the Temperature Sensor and Transmission of data to the server using MQTT.
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
