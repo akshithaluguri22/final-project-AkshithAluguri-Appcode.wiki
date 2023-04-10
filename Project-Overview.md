@@ -45,4 +45,4 @@ Ruthvik R Chanda : Responsible for getting the sensor data from the Humidity Sen
 Akshith Aluguri  : Responsible for getting the sensor data from the Temperature Sensor and Transmission of data to the server using MQTT.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+The project schedule is [HERE](https://github.com/users/akshithaluguri22/projects/4/views/1)
