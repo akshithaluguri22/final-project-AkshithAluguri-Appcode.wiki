@@ -8,8 +8,8 @@ The system can be used to monitor indoor air quality and provide real-time infor
 The project has a Raspberry Pi board that functions as a server, while the other Raspberry Pi board is a distinct client. The client is interfaced with a temperature sensor and a humidity sensor. WIFI is used to send data from client-side sensors to the server. 
 
 # Project Goals
-1. Build a coustum Iamge using Buildroot for server.
-2. Build a custon Image using Buildroot for Client.
+1. Build a custom Image using Buildroot for server.
+2. Build a custom Image using Buildroot for Client.
 3. Interface Temperature sensor using I2c.
 4. Implement MQTT connection between Client and server.
 
