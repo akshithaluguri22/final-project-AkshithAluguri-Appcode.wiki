@@ -41,6 +41,7 @@ ApplicationX code will be hosted in a repository at [TBD]
 ## Team project members:
 
 Ruthvik R Chanda : Responsible for getting the sensor data from the Humidity Sensor and Transmission of data to the server using MQTT.
+
 Akshith Aluguri  : Responsible for getting the sensor data from the Temperature Sensor and Transmission of data to the server using MQTT.
 
 # Schedule Page
