@@ -17,8 +17,9 @@ The project has a Raspberry Pi board that functions as a server, while the other
 Buildroot is used as a bring-up tool to handle the kernel in this project.
 
 # Hardware Platform
-1. Two Raspberry Pi 3B+ [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-2. Sensors - Humidity Sensor, Temperature Sensor.
+1. Raspberry Pi 3B+ (Client) [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+2. Raspberry Pi 4B  (Server)
+3. Sensors - Humidity Sensor, Temperature Sensor.
 
 # Open Source Projects Used
 1. [Buildroot](https://buildroot.org/)
