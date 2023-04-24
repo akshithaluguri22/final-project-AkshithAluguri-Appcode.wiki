@@ -45,6 +45,8 @@ Server Buildroot Repository will be hosted at [HERE](https://github.com/cu-ecen-
 
 Client Buildroot Repository will be hosted at [HERE](https://github.com/cu-ecen-aeld/final-project-akshithaluguri22)
 
+Application Code Repository will be hosted at [HERE](https://github.com/akshithaluguri22/final-project-AkshithAluguri-Appcode)
+
 # Group Overview
 ## Team project members:
 
