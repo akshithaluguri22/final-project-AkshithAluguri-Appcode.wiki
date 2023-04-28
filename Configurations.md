@@ -56,4 +56,4 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 
 # I2C
 
-### Steps to setup I2C on Buildroot:[I2C] (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
+### Steps to setup I2C on Buildroot:[I2C](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
