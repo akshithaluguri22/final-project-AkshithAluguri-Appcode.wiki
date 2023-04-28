@@ -30,7 +30,9 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 
 9. Set up the necessary files in rootfs_overlay directory as below to setup the wlan0 interface on raspberry pi. 
 ![image](https://user-images.githubusercontent.com/51955220/234746084-66a91099-a92b-4eba-b3c9-b2babbae3c64.png)
+
 -> Check this for [reference](https://github.com/cu-ecen-aeld/final-project-akshithaluguri22/commit/38c40bdd80d2c051e11bd4c4c6c3b97de463cd8e#diff-997cdeaf71e7cdb9ccb1068eda56c366fb8eb11f2ebdd609740fd284e0795e9d) 
+
 -> Change the Wifi details in the wpa_supplicant.conf file with corresponding SSID, passsword and passkey management. 
 
 10. Build the Image using the make or ./build.sh
