@@ -1,9 +1,7 @@
 # WI-FI
 
-This page describes how to setup Wi-Fi on Buildroot.
-
-## Steps
-
+### Steps to setup Wi-Fi on Buildroot:
+ 
 1. Build a default configuration of Build root for raspberry pi (3/4) with glibc toolchain.
 which can be done by -> make menuconfig(inside buildroot) > toolchain > C library > glibc 
 
@@ -41,10 +39,21 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 
 12. Once the raspberry pi boots up, WiFi is connected automatically. You can check if the Wi-Fi is connected using "ifconfig" or "ping" commands.
 
-# Common Issues and debug steps:
+### Common Issues and debug steps:
 
 1. After startup see if the brcmfmac package is loaded. by using command: lsmod
 
 2. if brcmfmac is not laoded you can load it by modprobe brcmfmac. and then do command: [PATH TO S40network] restart (exmaple: /etc/bin/S40network restart) to restart your network.
 
 3. ifup wlan0 and ifdown wlan0 can be used to turn on WiFi on or off.
+
+4. To connect to SSH from Laptop you can use: <RPi_username>@<IPADDRESS>
+
+
+# MQTT
+
+### Steps to setup MQTT on Buildroot: [MQTT](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/MQTT-Python-Example)
+
+# I2C
+
+### Steps to setup I2C on Buildroot:[I2C] (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c)
