@@ -39,18 +39,10 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 
 12. Once the raspberry pi boots up, WiFi is connected automatically. You can check if the Wi-Fi is connected using "ifconfig" or "ping" commands.
 
-13. ifup wlan0 and ifdown wlan0 can be used to turn on WiFi on or off.  
+# Common Issues and debug steps:
 
-# NOTE:
-  After completing above setup, you might have some trouble logging into target(pi) via SSH.
-You may be asked to provide password during ssh as shown below:
+1. After startup see if the brcmfmac package is loaded. by using command: lsmod
 
-![image](https://user-images.githubusercontent.com/89766346/161404249-ae22d56a-05b6-44f1-90a9-dee639ca6b6f.png)
+2. if brcmfmac is not laoded you can load it by modprobe brcmfmac. and then do command: [PATH TO S40network] restart (exmaple: /etc/bin/S40network restart) to restart your network.
 
-To resolve above issue, we must edit /etc/ssh/sshd_config as follows:
-1. uncomment and change PermitRootLogin parameter to yes
-2. uncomment and change PermitEmptyPasswords to yes
-
-Now, execute "passwd" command in raspberry Pi and enter password as "root" and retype password again as "root".
-
-Now, try logging into target (pi) via SSH as **root**, enter password also as **root**. You will successfully access the target.
+3. ifup wlan0 and ifdown wlan0 can be used to turn on WiFi on or off.
