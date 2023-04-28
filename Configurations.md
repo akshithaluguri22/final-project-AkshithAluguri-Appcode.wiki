@@ -47,7 +47,11 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 
 3. ifup wlan0 and ifdown wlan0 can be used to turn on WiFi on or off.
 
-4. To connect to SSH from Laptop you can use: <RPi_username>@<IPADDRESS>
+4. To connect to SSH from Laptop you can use: <RPi_username>@<IP_ADDRESS>
+
+5. If the Raspberry pi connects to Wifi IP_Address can be found by command : ifconfig by using a display.
+
+6. Without display You can use an [Advanced IP address Scanner](https://www.advanced-ip-scanner.com/) to check the IP address of the devices that are connected to your WiFi. Then connect through SSH.
 
 
 # MQTT
