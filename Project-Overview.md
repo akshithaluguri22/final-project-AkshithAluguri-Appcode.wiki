@@ -11,7 +11,8 @@ The project has a Raspberry Pi board that functions as a server, while the other
 1. Build a custom Image using Buildroot for server.
 2. Build a custom Image using Buildroot for Client.
 3. Interface Temperature sensor using I2c.
-4. Implement MQTT connection between Client and server.
+4. Interface Humidity sensor using GPIO.
+5. Implement MQTT connection between Client and server.
 
 # Target Build System
 Buildroot is used as a bring-up tool to handle the kernel in this project.
@@ -25,15 +26,21 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 1. [Buildroot](https://buildroot.org/)
 2. [MQTT](https://mqtt.org/)
 3. [I2C](https://www.kernel.org/doc/Documentation/i2c/dev-interface)
+4. [WiringPi](https://github.com/WiringPi)
 
 
 # Previously Discussed Content
 1. Configuring Buildroot
-2. SysLogging
+2. Init scripts
 
 # New Content
-1. Using build root, configure a wifi interface on a Raspberry Pi.
-2. Sensor interfacing over the client Raspberry Pi.
+1. Using build root, 
+a. configure a wifi interface on a Raspberry Pi.
+b. configure an MQTT interface on a Raspberry Pi.
+c. configure an i2c interface on a Raspberry Pi.
+d. configure a gpio interface on a Raspberry Pi.
+
+2. Sensors interfacing over the client Raspberry Pi.
 
 # Shared Material
 1. https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support
