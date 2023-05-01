@@ -2,8 +2,9 @@
 
 ### Steps to setup Wi-Fi on Buildroot:
  
-1. Build a default configuration of Build root for raspberry pi (3/4) with glibc toolchain.
+1. Build a default configuration of Build root for raspberry pi (3/4) with glibc toolchain. 
 which can be done by -> make menuconfig(inside buildroot) > toolchain > C library > glibc 
+Note: If you already Built the image with c library configuration(uClibc-ng) you should first clean the build and then build it again after changing. Clean build is specified [HERE]().
 
 2. Change the /dev management to Dynamic using devtmpfs + mdev
 which can be done by -> System Configuration > /dev management > Dynamic using devtmpfs + mdev
@@ -52,6 +53,9 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 5. If the Raspberry pi connects to Wifi IP_Address can be found by command : ifconfig by using a display.
 
 6. Without display You can use an [Advanced IP address Scanner](https://www.advanced-ip-scanner.com/) to check the IP address of the devices that are connected to your WiFi. Then connect through SSH.
+
+### Clean Build:
+
 
 
 # MQTT
