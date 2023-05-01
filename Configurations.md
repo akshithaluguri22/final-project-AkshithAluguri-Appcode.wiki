@@ -2,17 +2,20 @@
 
 ### Steps to setup Wi-Fi on Buildroot:
  
-1. Build a default configuration of Build root for raspberry pi (3/4) with glibc toolchain. 
+1. Build a default configuration of Build root for raspberry pi (3/4) with glibc toolchain.
+``` 
 which can be done by -> make menuconfig(inside buildroot) > toolchain > C library > glibc 
-
+```
 Note: If you already Built the image with c library configuration(uClibc-ng) you should first clean the build and then build it again after changing. Clean build is specified [HERE](https://github.com/akshithaluguri22/final-project-AkshithAluguri-Appcode/wiki/Configurations#clean-build).
 
 2. Change the /dev management to Dynamic using devtmpfs + mdev
+```
 which can be done by -> System Configuration > /dev management > Dynamic using devtmpfs + mdev
-
+```
 3. Set the path to rootfs_overlay in System configuration and create a folder in base external
+```
 which can be done by -> System Configuration > Root filesystem overlay directories > ../base_external/rootfs_overlay 
-
+```
 4. Select the Wi-Fi firmware to include it in Build root
 which can be done by -> Target packages > hardware handling > Firmware > rpi-wifi-firmware or brcmfmac-sdio-firmware-rpi-wifi(under brcmfmac-sdio-firmware-rpi) 
 
@@ -58,11 +61,10 @@ which can be done by -> Target packages -> Networking applications -> dropbear
 ### Clean Build:
 
 1. Create a file "clean.sh" with 
-
+```
 #!/bin/bash
-
 make -C ./buildroot distclean
-
+```
 in your root directory, and run it. 
 
 2. If a perfectly clean build is needed with new configuration. Delete the configuration files, so that it can create new configuration file. These are at /base_external/configs (ex: aesd_rpi_defconfig) and /buildroot/.config.
