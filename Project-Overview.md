@@ -35,9 +35,13 @@ Buildroot is used as a bring-up tool to handle the kernel in this project.
 
 # New Content
 1. Using build root, 
+
 a. configure a wifi interface on a Raspberry Pi.
+
 b. configure an MQTT interface on a Raspberry Pi.
+
 c. configure an i2c interface on a Raspberry Pi.
+
 d. configure a gpio interface on a Raspberry Pi.
 
 2. Sensors interfacing over the client Raspberry Pi.
