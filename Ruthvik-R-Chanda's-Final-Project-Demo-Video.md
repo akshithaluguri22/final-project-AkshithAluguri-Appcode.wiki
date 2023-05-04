@@ -6,7 +6,7 @@ This page provide's an overview of <Ruthvik R Chanda's> contribution to the AESD
 
 **#Video Outline**
 
-See <>
+See [FINAL DEMO](https://drive.google.com/file/d/1lA0at69h7859_PQEkcPRx0CzxaRrxCkE/view?usp=share_link)
 The video demonstrates the following:
 
 1. Setup of the buildroot for Raspberry Pi 4
