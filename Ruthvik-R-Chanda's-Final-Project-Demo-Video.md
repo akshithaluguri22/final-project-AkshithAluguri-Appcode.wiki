@@ -1,10 +1,10 @@
 Welcome to the final-project-Ruthvik-Chanda wiki !!
 
-**#Overview**
+**# Overview**
 
 This page provide's an overview of <Ruthvik R Chanda's> contribution to the AESD Final Project
 
-**#Video Outline**
+**# Video Outline**
 
 See [FINAL DEMO](https://drive.google.com/file/d/1lA0at69h7859_PQEkcPRx0CzxaRrxCkE/view?usp=share_link)
 The video demonstrates the following:
@@ -15,7 +15,7 @@ The video demonstrates the following:
 
 3. Sending Humidity Sensor Data over MQTT
 
-**#Challenges**
+**# Challenges**
 
 My most difficult challenge when implementing this project were:
 
@@ -30,7 +30,7 @@ My most difficult challenge when implementing this project were:
 5. Communication of Client - Server
 
 
-**#Lessons Learned**
+**# Lessons Learned**
 
 The most important topics I learned from this project were:
 
